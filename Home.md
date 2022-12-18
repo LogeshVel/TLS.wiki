@@ -18,6 +18,11 @@ Welcome to the TLS wiki!
 
 ![image](https://user-images.githubusercontent.com/69865283/208285329-296882ae-766e-488d-8391-811b53955387.png)
 
+### Public and Private keys
+
+![image](https://user-images.githubusercontent.com/69865283/208285373-f66ba8f3-49e3-4ebf-b7b9-d68c1f9638be.png)
+
+
 
 ## Data Integrity
 
