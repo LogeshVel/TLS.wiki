@@ -4,6 +4,11 @@ Welcome to the TLS wiki!
 
 [TLS Handshake Deep Dive](https://youtu.be/25_ftpJ-2ME)
 
+Overview of TLSv1.2
+
+![image](https://user-images.githubusercontent.com/69865283/208287181-3e9f8fb6-de25-4dda-99e6-e9c4d1961896.png)
+
+**The TLSv1.3 reduced the round trip time and some enhancements**
 
 # CIA
 
