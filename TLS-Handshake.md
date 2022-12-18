@@ -40,7 +40,7 @@ After the Certificate record the Client gots 2 new informations
 
 # Server Hello Done
 
-![image](https://user-images.githubusercontent.com/69865283/208281671-3ecac2fd-7388-4895-b376-3f7e30f9e64c.png)
+![image](https://user-images.githubusercontent.com/69865283/208281724-c1f6c425-73ad-4ce8-8e73-969a52b73ed3.png)
 
 Dummy message to indicate that **Server Hello is done**. The Different varients of the TLS handshake may send some more info in the Server Hello so at the end there is Server Hello done message to indicate the Server Hello is done.
 
