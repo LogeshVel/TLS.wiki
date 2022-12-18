@@ -26,7 +26,7 @@ This Concept of combining the message and key to produce the Hash is called **MA
 
 ### MAC
 
-![image](https://user-images.githubusercontent.com/69865283/208285011-029018a7-5738-4f2b-900a-fa540d48d922.png)
+![image](https://user-images.githubusercontent.com/69865283/208285159-def850cb-9c4e-4be2-8d08-a1a24356a291.png)
 
 # Key Exchange
 
