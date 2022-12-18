@@ -12,6 +12,13 @@ Welcome to the TLS wiki!
 
 ![image](https://user-images.githubusercontent.com/69865283/208284646-400bad18-db74-4d81-ab6d-c40a344e1db2.png)
 
+## Encryption
+
+![image](https://user-images.githubusercontent.com/69865283/208285273-3c974c20-e8f8-44ff-b073-4edc5e2de795.png)
+
+![image](https://user-images.githubusercontent.com/69865283/208285329-296882ae-766e-488d-8391-811b53955387.png)
+
+
 ## Data Integrity
 
 ![image](https://user-images.githubusercontent.com/69865283/208284780-658039e6-1a7f-4bfc-85b1-b7d46f69601e.png)
